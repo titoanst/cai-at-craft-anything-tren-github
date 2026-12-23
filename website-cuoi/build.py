@@ -6,15 +6,14 @@ css=''
 for fam,w,p in(('Noto Serif Display',300,'ns300'),('Be Vietnam Pro',400,'bv400'),('Be Vietnam Pro',600,'bv600')):
   for s,r in(('vietnamese',VN),('latin','U+0000-00FF,U+2013-2014,U+2018-201D,U+2026')):
     css+=f'@font-face{{font-family:"{fam}";font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{b(p+"-"+s+".woff2")}) format("woff2");unicode-range:{r}}}\n'
-silk="<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='#DDB56E' stroke-opacity='.11'>"+''.join(f"<circle cx='{x}' cy='{y}' r='{r}'/>" for x,y in((36,36),(0,0),(72,0),(0,72),(72,72)) for r in(8,16,24))+"</svg>"
-p=open('src/page.html').read()
-SILK='url("data:image/svg+xml,'+urllib.parse.quote(silk,safe="/:=' ")+'")'
-h=p.replace('/*FONTS*/',css).replace('/*SILK*/','url("data:image/svg+xml,'+urllib.parse.quote(silk,safe="/:=' ")+'")').replace('src="PHOTO"','src="data:image/webp;base64,'+b('photo-hd.webp')+'"')
+GR='url("data:image/svg+xml,'+urllib.parse.quote("<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .22 0 0 0 .22 -.03'/></filter><rect width='260' height='260' filter='url(#n)'/></svg>",safe="/:=' ")+'")'
+p=open('src/page.html').read().replace('/*GRAIN*/',GR)
+h=p.replace('/*FONTS*/',css).replace('src="PHOTO"','src="data:image/webp;base64,'+b('photo-hd.webp')+'"')
 open('index.html','w').write(h);print(len(h))
 
 # Bản nhẹ cho Vercel: ảnh, icon, manifest nằm riêng, phông chữ từ Google Fonts
 U='https://ke-hoach-cuoi-titoan-anna.vercel.app/'
-v=re.sub(r'<meta name="claude:search"[^\n]*\n','',p).replace('/*FONTS*/\n','').replace('/*SILK*/',SILK).replace('src="PHOTO"','src="photo2.webp"')
+v=re.sub(r'<meta name="claude:search"[^\n]*\n','',p).replace('/*FONTS*/\n','').replace('src="PHOTO"','src="photo2.webp"')
 v=v.replace('<style>',f'''<meta property="og:title" content="Quốc Toàn & Huỳnh Như · 27.6.2027">
 <meta property="og:description" content="Trân trọng kính mời · You are invited">
 <meta property="og:image" content="{U}photo2.webp">
