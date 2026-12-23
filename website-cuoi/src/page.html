@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Quốc Toàn & Huỳnh Như</title>
-<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: rước dâu 08:00, đãi tiệc 11:30. Song ngữ Việt Anh, có đếm ngược, thêm vào lịch, tải ảnh thiệp. Rèm nhung đỏ mở ra ảnh cưới và tấm thiệp giấy ngà viền vàng.">
+<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: đãi tiệc 11:30. Song ngữ Việt Anh, có đếm ngược, thêm vào lịch, tải ảnh thiệp. Rèm nhung đỏ mở ra ảnh cưới và tấm thiệp giấy ngà viền vàng.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#4C0E1C">
@@ -69,17 +69,11 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
 .cd .num{display:block;font-size:clamp(38px,11vw,56px)}
 .cd span{font-size:15px;color:var(--mute)}
 
-/* Lịch trình trên nền nhung */
+/* Lời kết trên nền nhung */
 .velvet{background:linear-gradient(rgba(66,11,24,.74),rgba(66,11,24,.74) 72%,rgba(66,11,24,.25)),var(--folds);color:var(--pearl);padding:92px 24px 84px}
 .velvet>*{max-width:520px;margin-left:auto;margin-right:auto}
 .lead{margin-top:14px;color:var(--rose);text-wrap:pretty}
-.tl{list-style:none;padding:0;margin-top:44px}
-.tl li{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center;padding:20px 0;border-top:1px solid;border-image:var(--foil) 1}
-.tl .num{font-size:clamp(42px,12vw,58px);line-height:1.1;min-width:2.35em}
-.tl b{display:block;text-wrap:balance;font-weight:600;font-size:18px;line-height:1.4}.tl span{color:var(--rose)}
-.tl .main{border-bottom:1px solid;padding:26px 0}
-.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
-.end{text-align:center;padding-top:100px}
+.end{text-align:center}
 .join{display:flex;justify-content:center}
 .join .hy{height:150px;width:auto;transition:transform 1.8s var(--ease)}
 .js .join .hy:first-child{transform:translateX(-14vw)}.js .join .hy:last-child{transform:translateX(14vw)}
@@ -125,15 +119,6 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
    <div class="cd" id="cd"><div><b class="num" id="c0">–</b><span data-i="u0">ngày</span></div><div><b class="num" id="c1">–</b><span data-i="u1">giờ</span></div><div><b class="num" id="c2">–</b><span data-i="u2">phút</span></div><div><b class="num" id="c3">–</b><span data-i="u3">giây</span></div></div>
   </section>
   <section class="velvet">
-   <h2 data-i="h2">Lịch trình ngày cưới</h2>
-   <p class="lead" data-i="lead">Buổi sáng hai nhà làm lễ, buổi trưa mời bạn dự tiệc cùng gia đình chúng tôi.</p>
-   <ol class="tl">
-    <li><div class="num">07:00</div><div><b data-i="e0">Nhà trai khởi hành</b><span data-i="p0">sang nhà gái đón dâu</span></div></li>
-    <li><div class="num">08:00</div><div><b data-i="e1">Rước dâu, lễ gia tiên</b><span data-i="p1">tại nhà gái</span></div></li>
-    <li><div class="num">09:45</div><div><b data-i="e3">Đón dâu về, lễ gia tiên</b><span data-i="p3">tại nhà trai</span></div></li>
-    <li><div class="num">11:00</div><div><b data-i="e4">Đón khách</b><span data-i="p2">tại nhà hàng</span></div></li>
-    <li class="main"><div class="num foil">11:30</div><div><b data-i="e2">Đãi tiệc nhà trai</b><span data-i="p5">Mời bạn cùng nâng ly</span></div></li>
-   </ol>
    <footer class="end"><div class="join" data-in aria-hidden="true"><svg class="hy" viewBox="0 0 100 200"><use href="#hy"/></svg><svg class="hy" viewBox="0 0 100 200"><use href="#hy" transform="matrix(-1 0 0 1 100 0)"/></svg></div>
    <p class="one" data-i="quote">Từ hai ngả đường, chúng tôi chọn chung một lối.</p>
    <p class="lead" data-i="thanks">Sự hiện diện của bạn là niềm vinh hạnh cho gia đình chúng tôi.</p></footer>
@@ -143,10 +128,10 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
 <script>
 {
 const D=document,R=D.documentElement,$=s=>D.querySelector(s);
-const EN={open:"Open invitation",date:"Sunday, 27 June 2027",h1:"You are warmly invited to our wedding reception",lead:"Our families hold the ceremonies in the morning, then we would love to have you at lunch.",e0:"The groom’s family sets off",p0:"to welcome the bride",e1:"Bridal procession and ancestral rite",e3:"Ancestral rite",p3:"at the groom’s home",e4:"Welcoming guests",p5:"Join us for a toast",p1:"at the bride’s home",e2:"Groom’s reception",p2:"at the restaurant",quote:"Two paths, one journey together.",h2:"The day’s schedule",mon:"June\n2027",wd:"Sunday",lunar:"23rd day of the 5th lunar month\nyear of Đinh Mùi",u0:"days",u1:"hours",u2:"min",u3:"sec",cal:"Add to calendar",png:"Save as image",copy:"Copy invitation",venue:"The restaurant address will be in the formal invitation to follow.",thanks:"Your presence would be our greatest honour."};
+const EN={open:"Open invitation",date:"Sunday, 27 June 2027",h1:"You are warmly invited to our wedding reception",e2:"Groom’s reception",p2:"at the restaurant",quote:"Two paths, one journey together.",mon:"June\n2027",wd:"Sunday",lunar:"23rd day of the 5th lunar month\nyear of Đinh Mùi",u0:"days",u1:"hours",u2:"min",u3:"sec",cal:"Add to calendar",png:"Save as image",copy:"Copy invitation",venue:"The restaurant address will be in the formal invitation to follow.",thanks:"Your presence would be our greatest honour."};
 const X={vi:{ok:"Đã chép lời mời.",no:"Máy không cho chép tự động.",hold:"Nhấn giữ vào ảnh để lưu.",img:"Đã tạo ảnh thiệp.",bad:"Chưa tạo được ảnh, thử lại giúp nhé.",ev:"Tiệc cưới Quốc Toàn & Huỳnh Như",inv:"Trân trọng mời bạn dành ngày Chủ nhật 27/6/2027 để chung vui cùng Quốc Toàn & Huỳnh Như. Nhà trai đãi tiệc lúc 11:30 tại nhà hàng. Thiệp mời chính thức sẽ gửi sau.",det:"Đãi tiệc 11:30 tại nhà hàng"},
 en:{ok:"Invitation copied.",no:"This device blocked copying.",hold:"Press and hold the image to save it.",img:"Image created.",bad:"Could not create the image. Please try again.",ev:"Wedding of Quốc Toàn & Huỳnh Như",inv:"Please save Sunday, 27 June 2027 to celebrate with Quốc Toàn & Huỳnh Như. The groom’s family reception begins at 11:30 at the restaurant. Formal invitation to follow.",det:"Reception 11:30 at the restaurant"}};
-const VI={};D.querySelectorAll("[data-i]").forEach(e=>VI[e.dataset.i]=e.innerText.trim());
+const VI={p2:"tại nhà hàng"};D.querySelectorAll("[data-i]").forEach(e=>VI[e.dataset.i]=e.innerText.trim());
 let lang="vi";try{const v=localStorage.getItem("thiep-lang");lang=v==="vi"||v==="en"?v:/^vi/i.test(navigator.language||"vi")?"vi":"en"}catch(e){}
 const t=k=>(lang==="vi"?VI:EN)[k];
 function render(){R.lang=lang;D.querySelectorAll("[data-i]").forEach(e=>{e.textContent=t(e.dataset.i);if(/lunar|mon/.test(e.dataset.i))e.style.whiteSpace="pre-line"});
