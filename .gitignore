@@ -2,3 +2,4 @@ website-cuoi/index.html
 __pycache__/
 node_modules/
 .env*
+website-cuoi/vercel/
