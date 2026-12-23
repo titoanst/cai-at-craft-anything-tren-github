@@ -16,7 +16,7 @@ U='https://ke-hoach-cuoi-titoan-anna.vercel.app/'
 v=re.sub(r'<meta name="claude:search"[^\n]*\n','',p).replace('/*FONTS*/\n','').replace('src="PHOTO"','src="photo2.webp"')
 v=v.replace('<style>',f'''<meta property="og:title" content="Quốc Toàn & Huỳnh Như · 27.6.2027">
 <meta property="og:description" content="Trân trọng kính mời · You are invited">
-<meta property="og:image" content="{U}photo2.webp">
+<meta property="og:image" content="{U}og.jpg">
 <link rel="apple-touch-icon" href="icon2.png">
 <link rel="manifest" href="manifest2.webmanifest">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
