@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Quốc Toàn & Huỳnh Như</title>
-<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: rước dâu 08:00, khai tiệc 11:00. Song ngữ Việt Anh, có đếm ngược, thêm vào lịch, tải ảnh thiệp.">
+<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: rước dâu 08:00, đãi tiệc 11:30. Song ngữ Việt Anh, có đếm ngược, thêm vào lịch, tải ảnh thiệp.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#6E0F20">
@@ -112,11 +112,11 @@ h2{font-size:clamp(32px,8.4vw,46px)}
   <header class="names"><h1><span>Quốc Toàn</span><span>Huỳnh Như</span></h1><p class="when" data-i="date">Chủ nhật, 27 tháng 6 năm 2027</p></header>
   <section class="sec" id="s1">
    <h2 data-i="h1">Mời bạn đến chung vui</h2>
-   <p class="lead" data-i="lead">Buổi sáng chúng tôi rước dâu từ nhà gái, rồi cùng về nhà hàng khai tiệc.</p>
+   <p class="lead" data-i="lead">Buổi sáng chúng tôi rước dâu từ nhà gái, rồi cùng về nhà hàng đãi tiệc.</p>
    <div class="ways" data-in>
     <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0V62C0 82 50 76 50 100"/><path d="M100 0V62C100 82 50 76 50 100"/></svg>
     <div class="ev"><div class="num">08:00</div><b data-i="e1">Rước dâu</b><span data-i="p1">tại nhà gái</span></div>
-    <div class="ev b"><div class="num">11:00</div><b data-i="e2">Khai tiệc nhà trai</b><span data-i="p2">tại nhà hàng</span></div>
+    <div class="ev b"><div class="num">11:30</div><b data-i="e2">Đãi tiệc nhà trai</b><span data-i="p2">tại nhà hàng</span></div>
    </div>
    <p class="one" data-i="quote">Từ hai ngả đường, chúng tôi chọn chung một lối.</p>
   </section>
@@ -136,8 +136,8 @@ h2{font-size:clamp(32px,8.4vw,46px)}
 {
 const D=document,R=D.documentElement,$=s=>D.querySelector(s);
 const EN={open:"Open invitation",date:"Sunday, 27 June 2027",h1:"Come celebrate with us",lead:"In the morning we bring the bride from her family home, then head to the restaurant together.",e1:"Bridal procession",p1:"at the bride’s home",e2:"Groom’s reception",p2:"at the restaurant",quote:"Two paths, one journey together.",h2:"Please save this day",mon:"June",wd:"Sunday",lunar:"23rd day of the 5th lunar month\nyear of Đinh Mùi",u0:"days",u1:"hours",u2:"min",u3:"sec",cal:"Add to calendar",png:"Save as image",copy:"Copy invitation",venue:"The restaurant address will be in the formal invitation to follow.",thanks:"Your presence would be our greatest honour."};
-const X={vi:{ok:"Đã chép lời mời.",no:"Máy không cho chép tự động.",hold:"Nhấn giữ vào ảnh để lưu.",img:"Đã tạo ảnh thiệp.",bad:"Chưa tạo được ảnh, thử lại giúp nhé.",ev:"Tiệc cưới Quốc Toàn & Huỳnh Như",inv:"Trân trọng mời bạn dành ngày Chủ nhật 27/6/2027 để chung vui cùng Quốc Toàn & Huỳnh Như. Tiệc cưới nhà trai khai tiệc lúc 11:00 tại nhà hàng. Thiệp mời chính thức sẽ gửi sau.",det:"Khai tiệc 11:00 tại nhà hàng"},
-en:{ok:"Invitation copied.",no:"This device blocked copying.",hold:"Press and hold the image to save it.",img:"Image created.",bad:"Could not create the image. Please try again.",ev:"Wedding of Quốc Toàn & Huỳnh Như",inv:"Please save Sunday, 27 June 2027 to celebrate with Quốc Toàn & Huỳnh Như. The groom’s family reception begins at 11:00 at the restaurant. Formal invitation to follow.",det:"Reception 11:00 at the restaurant"}};
+const X={vi:{ok:"Đã chép lời mời.",no:"Máy không cho chép tự động.",hold:"Nhấn giữ vào ảnh để lưu.",img:"Đã tạo ảnh thiệp.",bad:"Chưa tạo được ảnh, thử lại giúp nhé.",ev:"Tiệc cưới Quốc Toàn & Huỳnh Như",inv:"Trân trọng mời bạn dành ngày Chủ nhật 27/6/2027 để chung vui cùng Quốc Toàn & Huỳnh Như. Nhà trai đãi tiệc lúc 11:30 tại nhà hàng. Thiệp mời chính thức sẽ gửi sau.",det:"Đãi tiệc 11:30 tại nhà hàng"},
+en:{ok:"Invitation copied.",no:"This device blocked copying.",hold:"Press and hold the image to save it.",img:"Image created.",bad:"Could not create the image. Please try again.",ev:"Wedding of Quốc Toàn & Huỳnh Như",inv:"Please save Sunday, 27 June 2027 to celebrate with Quốc Toàn & Huỳnh Như. The groom’s family reception begins at 11:30 at the restaurant. Formal invitation to follow.",det:"Reception 11:30 at the restaurant"}};
 const VI={};D.querySelectorAll("[data-i]").forEach(e=>VI[e.dataset.i]=e.innerText.trim());
 let lang="vi";try{const v=localStorage.getItem("thiep-lang");lang=v==="vi"||v==="en"?v:/^vi/i.test(navigator.language||"vi")?"vi":"en"}catch(e){}
 const t=k=>(lang==="vi"?VI:EN)[k];
@@ -145,11 +145,11 @@ function render(){R.lang=lang;D.querySelectorAll("[data-i]").forEach(e=>{e.textC
  D.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
  $("#ph").alt=lang==="vi"?"Quốc Toàn và Huỳnh Như khoác tay nhau, mặc áo dài cưới màu kem thêu hoa":"Quốc Toàn and Huỳnh Như arm in arm in cream embroidered wedding áo dài";
  $("#msg").textContent="";
- $("#gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(X[lang].ev)+"&dates=20270627T040000Z/20270627T070000Z&details="+encodeURIComponent(X[lang].det)}
+ $("#gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(X[lang].ev)+"&dates=20270627T043000Z/20270627T073000Z&details="+encodeURIComponent(X[lang].det)}
 R.classList.add("js");render();
 D.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem("thiep-lang",lang)}catch(e){}render()});
 
-const T=Date.parse("2027-06-27T11:00:00+07:00");let iv;
+const T=Date.parse("2027-06-27T11:30:00+07:00");let iv;
 function tick(){const s=Math.floor((T-Date.now())/1000);if(s<0){$("#cd").hidden=true;$("#cd").style.display="none";clearInterval(iv);return}
  [s/86400,s%86400/3600,s%3600/60,s%60].forEach((n,i)=>$("#c"+i).textContent=i?String(Math.floor(n)).padStart(2,"0"):Math.floor(n))}
 iv=setInterval(tick,1000);tick();
