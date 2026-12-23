@@ -9,7 +9,7 @@ for fam,w,p in(('Noto Serif Display',300,'ns300'),('Be Vietnam Pro',400,'bv400')
 silk="<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='#DDB56E' stroke-opacity='.11'>"+''.join(f"<circle cx='{x}' cy='{y}' r='{r}'/>" for x,y in((36,36),(0,0),(72,0),(0,72),(72,72)) for r in(8,16,24))+"</svg>"
 p=open('src/page.html').read()
 SILK='url("data:image/svg+xml,'+urllib.parse.quote(silk,safe="/:=' ")+'")'
-h=p.replace('/*FONTS*/',css).replace('/*SILK*/','url("data:image/svg+xml,'+urllib.parse.quote(silk,safe="/:=' ")+'")').replace('src="PHOTO"','src="data:image/jpeg;base64,'+b('photo.jpg')+'"')
+h=p.replace('/*FONTS*/',css).replace('/*SILK*/','url("data:image/svg+xml,'+urllib.parse.quote(silk,safe="/:=' ")+'")').replace('src="PHOTO"','src="data:image/webp;base64,'+b('photo-hd.webp')+'"')
 open('index.html','w').write(h);print(len(h))
 
 # Bản nhẹ cho Vercel: ảnh, icon, manifest nằm riêng, phông chữ từ Google Fonts
