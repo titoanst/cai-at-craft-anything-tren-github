@@ -9,11 +9,14 @@ for fam,w,p in(('Noto Serif Display',300,'ns300'),('Be Vietnam Pro',400,'bv400')
 GR='url("data:image/svg+xml,'+urllib.parse.quote("<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .22 0 0 0 .22 -.03'/></filter><rect width='260' height='260' filter='url(#n)'/></svg>",safe="/:=' ")+'")'
 p=open('src/page.html').read().replace('/*GRAIN*/',GR)
 h=p.replace('/*FONTS*/',css).replace('src="PHOTO"','src="data:image/webp;base64,'+b('photo-hd.webp')+'"')
+
+for k in('a2','a3'):h=h.replace(f'src="{k.upper()}"','src="data:image/webp;base64,'+b(k+'.webp')+'"')
 open('index.html','w').write(h);print(len(h))
 
 # Bản nhẹ cho Vercel: ảnh, icon, manifest nằm riêng, phông chữ từ Google Fonts
 U='https://ke-hoach-cuoi-titoan-anna.vercel.app/'
 v=re.sub(r'<meta name="claude:search"[^\n]*\n','',p).replace('/*FONTS*/\n','').replace('src="PHOTO"','src="photo2.webp"')
+for k in('a2','a3'):v=v.replace(f'src="{k.upper()}"',f'src="{k}.webp"')
 v=v.replace('<style>',f'''<meta property="og:title" content="Quốc Toàn & Huỳnh Như · 27.6.2027">
 <meta property="og:description" content="Trân trọng kính mời · You are invited">
 <meta property="og:image" content="{U}og.jpg">

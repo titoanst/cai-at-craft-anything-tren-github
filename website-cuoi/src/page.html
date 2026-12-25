@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <title>Quốc Toàn & Huỳnh Như</title>
-<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: đãi tiệc 11:30. Song ngữ Việt Anh, có đếm ngược. Ảnh cưới làm bìa, chạm để mở thiệp và tấm thiệp giấy ngà viền vàng.">
+<meta name="claude:search" content="Thiệp cưới online của Quốc Toàn và Huỳnh Như, Chủ nhật 27/6/2027: tiệc cưới 11:30. Song ngữ Việt Anh, có đếm ngược. Ảnh cưới làm bìa, chạm để mở; hai ảnh đời thường; hai sợi chỉ vàng chạy dọc thiệp theo tay cuộn rồi se làm một ở dấu song hỷ.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#470C19">
@@ -48,8 +49,17 @@ h1{font-size:clamp(50px,15.2vw,96px);line-height:1.16;letter-spacing:-.02em}
 h1 span{display:block}
 
 
+/* Hai sợi chỉ vàng: hai ngả đường, chung một lối */
+.col{position:relative}
+.thread{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:hidden}
+.thread path{fill:none;stroke:url(#gold);stroke-width:1.7;stroke-linecap:round}
+.names h1,.card,.cd,.end{position:relative;z-index:2}
+.guest{font:600 clamp(18px,2.6vh,22px)/1.4 var(--body);margin-bottom:1.2vh;text-wrap:balance}
+.anim .seal{opacity:0;transform:scale(1.55) rotate(-9deg);transition:opacity .3s,transform .55s cubic-bezier(.3,0,.2,1)}
+.anim .seal.on{opacity:1;transform:none}
+
 /* Tấm thiệp giấy dày, mép dát vàng */
-.sec{padding:44px 16px 80px;max-width:600px;margin:0 auto}
+.sec{padding:132px 16px 88px;max-width:600px;margin:0 auto}
 .card{position:relative;background:var(--card);text-align:center;padding:52px 22px 44px;box-shadow:0 1px 0 #fff inset,0 2px 3px rgba(62,10,22,.18),0 30px 60px -12px rgba(62,10,22,.38)}
 .card::before{content:"";position:absolute;inset:9px;border:1px solid;border-image:var(--foil) 1;pointer-events:none}
 h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
@@ -63,8 +73,13 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
 .cd .num{display:block;font-size:clamp(38px,11vw,56px)}
 .cd span{font-size:15px;color:var(--mute)}
 
+/* Hai tấm ảnh trên đường đi: một lệch bên, một tràn ngang, chừa lối cho sợi chỉ */
+.alb{display:grid;max-width:760px;margin:0 auto;padding:88px 22px 120px;row-gap:56px}
+.alb img{position:relative;z-index:2;display:block;height:auto;width:68%;border:8px solid var(--card);box-shadow:0 2px 3px rgba(62,10,22,.16),0 26px 48px -14px rgba(62,10,22,.4)}
+.alb img:nth-child(1){justify-self:end}.alb img:nth-child(2){width:100%}
+
 /* Lời kết: dấu sáp đồng trên giấy đỏ rượu */
-.paper{color:#F3EADD;background:var(--grain),linear-gradient(#5C1424,#470C19);padding:92px 24px 88px}
+.paper{color:#F3EADD;background:var(--grain),linear-gradient(#5C1424,#470C19);padding:250px 24px 150px}
 .paper>*{max-width:520px;margin-left:auto;margin-right:auto}
 .lead{color:#DDBFB8}
 .end{text-align:center}
@@ -79,7 +94,7 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
  .pic img{height:100%;aspect-ratio:auto}
  .names{margin:0;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
  h1{font-size:clamp(72px,8.2vw,138px);white-space:nowrap}
- .sec{padding-top:0;padding-bottom:112px}.card{padding:68px 56px 60px}.paper{padding-block:120px}
+ .sec{padding-top:60px;padding-bottom:112px}.card{padding:68px 56px 60px}.paper{padding-block:300px 170px}.alb{padding:90px 48px 150px;row-gap:84px}.alb img{width:60%;border-width:12px}
 }
 @media(min-width:600px) and (max-height:500px){
  .to p span{display:inline}.to p span+span::before{content:" & "}
@@ -92,28 +107,33 @@ h2{font-size:clamp(29px,7.7vw,42px);line-height:1.3}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="wax" cx=".36" cy=".28" r=".85"><stop stop-color="#B98B6E"/><stop offset=".5" stop-color="#8F6248"/><stop offset="1" stop-color="#573423"/></radialGradient><path id="h" d="M50 2V38M8 17H100M20 38H80M22 52H78V82H22ZM35 88L41 108M65 88L59 108M0 114H100M18 134H82V186H18Z"/><g id="hh"><use href="#h"/><use href="#h" transform="matrix(-1 0 0 1 200 0)"/></g></svg>
 <div class="gate" id="gate">
  <div class="cov"><img id="cv" alt=""></div>
- <div class="to"><p><span>Quốc Toàn</span><span>Huỳnh Như</span></p><small data-i="date">Chủ nhật, 27 tháng 6 năm 2027</small><button class="go" id="go" data-i="open">Chạm để mở</button></div>
+ <div class="to"><div class="guest" id="gg" hidden></div><p><span>Quốc Toàn</span><span>Huỳnh Như</span></p><small data-i="date">Chủ nhật, 27 tháng 6 năm 2027</small><button class="go" id="go" data-i="open">Chạm để mở</button></div>
 </div>
 <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button><button data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
 <main>
  <div class="pic"><img id="ph" src="PHOTO" width="720" height="900" alt="Quốc Toàn và Huỳnh Như khoác tay nhau, mặc áo dài cưới màu kem thêu hoa"></div>
- <div class="col">
+ <div class="col" id="col">
+  <svg class="thread" id="th" aria-hidden="true"><defs><linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#B98C4B"/><stop id="g1" stop-color="#B98C4B"/><stop id="g2" stop-color="#EBCF97"/><stop offset="1" stop-color="#EBCF97"/></linearGradient></defs><path/><path/><path/></svg>
   <header class="names"><h1><span>Quốc Toàn</span><span>Huỳnh Như</span></h1></header>
   <section class="sec">
    <div class="card">
-    <h2 data-i="h1">Trân trọng kính mời bạn đến dự tiệc cưới</h2>
+    <h2 id="hi" data-i="h1">Trân trọng kính mời quý khách đến dự tiệc cưới</h2>
     <div class="num hour">11:30</div>
-    <p class="what" data-i="e2">Đãi tiệc nhà trai</p>
+    <p class="what" data-i="e2">Tiệc cưới nhà trai</p>
     <div class="day"><span data-i="wd">Chủ nhật</span><div class="num">27</div><span data-i="mon">Tháng 6<br>2027</span></div>
     <p class="lun" data-i="lunar">Ngày 23 tháng 5 âm lịch<br>năm Đinh Mùi</p>
     <p class="ven" data-i="venue">Địa chỉ nhà hàng sẽ được cập nhật tại đây.</p>
    </div>
    <div class="cd" id="cd"><div><b class="num" id="c0">–</b><span data-i="u0">ngày</span></div><div><b class="num" id="c1">–</b><span data-i="u1">giờ</span></div><div><b class="num" id="c2">–</b><span data-i="u2">phút</span></div><div><b class="num" id="c3">–</b><span data-i="u3">giây</span></div></div>
   </section>
+  <section class="alb" id="alb">
+   <img src="A2" width="840" height="1051" alt="Quốc Toàn và Huỳnh Như đứng cạnh nhau, phía sau là đồi thông">
+   <img src="A3" width="1320" height="880" alt="Quốc Toàn và Huỳnh Như ôm nhau, cùng nhìn về phía đồi núi">
+  </section>
   <section class="paper">
    <footer class="end"><svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><path d="M186.8 79.4Q188.2 100.0 182.8 118.6Q177.4 137.3 167.5 154.8Q157.6 172.3 138.3 177.6Q118.9 182.8 99.3 185.7Q79.8 188.7 62.2 179.0Q44.7 169.4 34.2 153.1Q23.6 136.8 16.5 118.4Q9.4 100.0 16.6 81.7Q23.9 63.3 34.0 46.6Q44.1 29.9 62.6 23.6Q81.1 17.2 100.0 17.1Q119.0 17.0 137.4 23.5Q155.8 30.0 170.6 44.5Q185.4 58.9 186.8 79.4Z" fill="url(#wax)"/><circle cx="100" cy="100" r="67" fill="#885C43"/><g fill="none"><path d="M52 147A67 67 0 0 1 147 53" stroke="#4E2D1E" stroke-width="4"/><path d="M53 148A67 67 0 0 0 148 53" stroke="#D0A88C" stroke-width="2.5"/><g transform="translate(62 63) scale(.38)" stroke-width="13"><use href="#hh" stroke="#4E2D1E" transform="translate(-4 -5)"/><use href="#hh" stroke="#D0A88C" transform="translate(3 4)"/><use href="#hh" stroke="#A07355"/></g></g></svg>
    <p class="one" data-i="quote">Từ hai ngả đường, chúng tôi chọn chung một lối.</p>
-   <p class="lead" data-i="thanks">Sự hiện diện của bạn là niềm vinh hạnh cho gia đình chúng tôi.</p></footer>
+   <p class="lead" data-i="thanks">Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi.</p></footer>
   </section>
  </div>
 </main>
@@ -124,8 +144,11 @@ const EN={open:"Tap to open",date:"Sunday, 27 June 2027",h1:"You are warmly invi
 const VI={};D.querySelectorAll("[data-i]").forEach(e=>VI[e.dataset.i]=e.innerText.trim());
 let lang="vi";try{const v=localStorage.getItem("thiep-lang");lang=v==="vi"||v==="en"?v:/^vi/i.test(navigator.language||"vi")?"vi":"en"}catch(e){}
 const t=k=>(lang==="vi"?VI:EN)[k];
+let guest="";try{guest=(new URLSearchParams(location.search).get("moi")||"").replace(/\s+/g," ").trim().slice(0,48)}catch(e){}
 function render(){R.lang=lang;D.querySelectorAll("[data-i]").forEach(e=>{e.textContent=t(e.dataset.i);if(/lunar|mon/.test(e.dataset.i))e.style.whiteSpace="pre-line"});
  D.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+ if(guest){$("#gg").hidden=false;$("#gg").textContent=(lang==="vi"?"Thân mời ":"Dear ")+guest;
+  $("#hi").textContent=lang==="vi"?"Trân trọng kính mời "+guest+" đến dự tiệc cưới":guest+", you are warmly invited to our wedding reception"}
  $("#ph").alt=lang==="vi"?"Quốc Toàn và Huỳnh Như khoác tay nhau, mặc áo dài cưới màu kem thêu hoa":"Quốc Toàn and Huỳnh Như arm in arm in cream embroidered wedding áo dài"}
 history.scrollRestoration="manual";$("#cv").src=$("#ph").src;R.classList.add("js");render();
 D.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem("thiep-lang",lang)}catch(e){}render()});
@@ -138,6 +161,36 @@ iv=setInterval(tick,1000);tick();
 const main=$("main"),lg=$(".lang");main.inert=true;lg.inert=true;
 $("#gate").onclick=()=>{if(R.classList.contains("opening"))return;R.classList.add("opening");main.inert=false;lg.inert=false;
  setTimeout(()=>R.classList.add("opened"),matchMedia("(prefers-reduced-motion:reduce)").matches?20:1850)};
+
+/* Sợi chỉ: đo vị trí thật của từng khối rồi vẽ, chạy theo tay cuộn */
+const col=$("#col"),th=$("#th"),P=[...th.querySelectorAll("path")],seal=$(".seal"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let tab=[],cur=0,raf=0,endY=0;
+// đường cong mềm qua các điểm, tiếp tuyến dọc
+const curve=a=>a.slice(1).reduce((d,[x,y],i)=>{const[u,v]=a[i],m=(y-v)/2;return d+`C${u} ${v+m} ${x} ${y-m} ${x} ${y}`},`M${a[0]}`);
+function weave(){
+ const o=col.getBoundingClientRect(),W=o.width,H=o.height,b=e=>{const q=e.getBoundingClientRect();return{l:q.left-o.left,r:q.right-o.left,t:q.top-o.top,b:q.bottom-o.top}};
+ const n=b($("h1")),c=b($(".card")),k=b($("#cd")),A=[...D.querySelectorAll(".alb img")].map(b),z=b($(".paper")),e=b($(".end")),cx=W/2;
+ const sy=e.t+(seal.offsetTop||0)+seal.clientHeight/2,g=Math.max(7,c.l/2),gap=c.t-n.b,y0=n.b+gap*.2,mid=n.b+gap*.55;
+ const amp=Math.min(46,W*.1),h=(sy-52-z.t)/4;
+ const side=s=>{const X=d=>cx+s*d,out=cx-g;
+  return`M${X(cx+4)} ${y0-gap*.12}C${X(cx*.55)} ${y0-gap*.12} ${X(cx*.3)} ${mid} ${X(9)} ${mid}`+
+   `C${X(-cx*.18)} ${mid} ${X(-cx*.1)} ${mid-gap*.24} ${X(cx*.12)} ${mid-gap*.12}C${X(cx*.5)} ${mid+gap*.1} ${X(out)} ${mid} ${X(out)} ${c.t+70}`+
+   curve([[X(out),c.t+70],[X(out),k.b],[X(-out),(A[0].t+A[0].b)/2],[X(out),A[1].t+(A[1].b-A[1].t)*.35],[X(out),A[1].b],[X(amp),z.t+h*.9],[X(-amp*.62),z.t+h*1.75],[X(amp*.34),z.t+h*2.5],[X(0),z.t+h*3.2],[X(0),sy]]).replace(/^M[^C]+/,"")};
+ th.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ P[0].setAttribute("d",side(-1));P[1].setAttribute("d",side(1));P[2].setAttribute("d",`M${cx} ${e.b+34}V${H}`);
+ $("#gold").setAttribute("y2",H);$("#g1").setAttribute("offset",(z.t-6)/H);$("#g2").setAttribute("offset",(z.t+6)/H);
+ endY=sy;tab=P.map(p=>{const L=p.getTotalLength(),a=[];let m=0;for(let i=0;i<=240;i++){m=Math.max(m,p.getPointAtLength(L*i/240).y);a.push(m)}return{L,a}});
+ paint()}
+function paint(){P.forEach((p,i)=>{const{L,a}=tab[i];let j=a.findIndex(y=>y>cur);if(j<0)j=240;else if(j>0)j=j-1+(cur-a[j-1])/(a[j]-a[j-1]||1);
+  p.style.strokeDasharray=`${L*j/240} ${L+9}`;p.style.visibility=j>0?"visible":"hidden"});
+ seal.classList.toggle("on",cur>=endY-4)}
+function aim(){if(still)return 1e6;if(!R.classList.contains("opening"))return 0;
+ const top=col.getBoundingClientRect().top;return innerHeight+scrollY>=R.scrollHeight-6?col.offsetHeight+2:innerHeight*.8-top}
+function run(){raf=0;const q=aim(),d=q-cur;if(still||Math.abs(d)<.6)cur=q;else{cur+=d*.075;raf=requestAnimationFrame(run)}paint()}
+const go=()=>{if(!raf)raf=requestAnimationFrame(run)};
+if(!still)R.classList.add("anim");
+weave();const ro=new ResizeObserver(()=>{weave();go()});ro.observe(col);
+addEventListener("scroll",go,{passive:true});addEventListener("resize",go);$("#gate").addEventListener("click",()=>setTimeout(go,1300));go();
 }
 </script>
 </body>
